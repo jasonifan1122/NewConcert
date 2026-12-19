@@ -3,22 +3,6 @@
     "month": "新聞",
     "day": "快報",
     "wk": "自動",
-    "artist": "蔡依林2027大巨蛋演唱會還有機會！24萬張...",
-    "tags": [
-      "mando"
-    ],
-    "famous": false,
-    "venue": "新聞情報，點擊前往查看",
-    "sale": "17 Dec 2026",
-    "platform": "Google 新聞",
-    "status": "wait",
-    "statusText": "最新上架",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazBiVEs4WWhHNVpCX0VyTU5IOS1TYnI0c1dON0hHNGIzNURZRUhPMkJIWTNSOWlMUkpBN0QybDJDeERCWWpqQVphSVV6cTN4UVZTYzl1NGdUTFdTQ3JPMWdTdnVxTXJzN095OTNTbFZ1b0Z5VlMwalZhbENRLTVBZzFoUmFmQQ?oc=5"
-  },
-  {
-    "month": "新聞",
-    "day": "快報",
-    "wk": "自動",
     "artist": "朴軫永台北演唱會爭議懶人包》10 年前逼子瑜...",
     "tags": [
       "mando"
@@ -35,13 +19,29 @@
     "month": "新聞",
     "day": "快報",
     "wk": "自動",
+    "artist": "蔡依林2027大巨蛋演唱會還有機會！24萬張...",
+    "tags": [
+      "mando"
+    ],
+    "famous": false,
+    "venue": "新聞情報，點擊前往查看",
+    "sale": "17 Dec 2026",
+    "platform": "Google 新聞",
+    "status": "wait",
+    "statusText": "最新上架",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazBiVEs4WWhHNVpCX0VyTU5IOS1TYnI0c1dON0hHNGIzNURZRUhPMkJIWTNSOWlMUkpBN0QybDJDeERCWWpqQVphSVV6cTN4UVZTYzl1NGdUTFdTQ3JPMWdTdnVxTXJzN095OTNTbFZ1b0Z5VlMwalZhbENRLTVBZzFoUmFmQQ?oc=5"
+  },
+  {
+    "month": "新聞",
+    "day": "快報",
+    "wk": "自動",
     "artist": "2027泰民台北演唱會12/18開賣！寬宏售...",
     "tags": [
       "mando"
     ],
     "famous": false,
     "venue": "新聞情報，點擊前往查看",
-    "sale": "18 Dec 2026",
+    "sale": "19 Dec 2026",
     "platform": "Google 新聞",
     "status": "wait",
     "statusText": "最新上架",
