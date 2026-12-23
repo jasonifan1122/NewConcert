@@ -3,13 +3,29 @@
     "month": "新聞",
     "day": "快報",
     "wk": "自動",
+    "artist": "2027 台灣演唱會總整理：日韓歐美藝人來台...",
+    "tags": [
+      "mando"
+    ],
+    "famous": false,
+    "venue": "新聞情報，點擊前往查看",
+    "sale": "18 Dec 2026",
+    "platform": "Google 新聞",
+    "status": "wait",
+    "statusText": "最新上架",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdDYzd3hrVXFIMkp3UHF3SFRGeHpNeW9QUHJhMTZqX3FCX2UyWWo4aDFwRS02enBOc2lFdG9CekMxN2FUdDRTOW1rRlVENEp0LXl2RFRDY3pfcWdDeUdaYVNrQi1OWk84?oc=5"
+  },
+  {
+    "month": "新聞",
+    "day": "快報",
+    "wk": "自動",
     "artist": "IU 2027高雄演唱會票價出爐！搶票日期、...",
     "tags": [
       "mando"
     ],
     "famous": false,
     "venue": "新聞情報，點擊前往查看",
-    "sale": "23 Dec 2026",
+    "sale": "22 Dec 2026",
     "platform": "Google 新聞",
     "status": "wait",
     "statusText": "最新上架",
@@ -30,22 +46,6 @@
     "status": "wait",
     "statusText": "最新上架",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CM2YwbVhhYU9nSlpkem1qNHJFX2dCVUl5X3FHNzBKYXZHNnd5QXJtQnMzMzBtNGNIY0cxYVU2bXAyT0NhVG1FSXNobkI5UjJsbWJTR1F1dlpEMXBOMWthVGZR?oc=5"
-  },
-  {
-    "month": "新聞",
-    "day": "快報",
-    "wk": "自動",
-    "artist": "2027 台灣演唱會總整理：日韓歐美藝人來台...",
-    "tags": [
-      "mando"
-    ],
-    "famous": false,
-    "venue": "新聞情報，點擊前往查看",
-    "sale": "18 Dec 2026",
-    "platform": "Google 新聞",
-    "status": "wait",
-    "statusText": "最新上架",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdDYzd3hrVXFIMkp3UHF3SFRGeHpNeW9QUHJhMTZqX3FCX2UyWWo4aDFwRS02enBOc2lFdG9CekMxN2FUdDRTOW1rRlVENEp0LXl2RFRDY3pfcWdDeUdaYVNrQi1OWk84?oc=5"
   },
   {
     "month": "9月",
